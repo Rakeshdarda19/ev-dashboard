@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "rows": 50000,
+    "generated_from": "Electric_Vehicle_Population_Data.csv"
+  },
+  "by_year": [
+    {
+      "Model Year": 1998,
+      "count": 1
+    },
+    {
+      "Model Year": 2000,
+      "count": 1
+    },
+    {
+      "Model Year": 2002,
+      "count": 1
+    },
+    {
+      "Model Year": 2008,
+      "count": 2
+    },
+    {
+      "Model Year": 2010,
+      "count": 10
+    },
+    {
+      "Model Year": 2011,
+      "count": 199
+    },
+    {
+      "Model Year": 2012,
+      "count": 390
+    },
+    {
+      "Model Year": 2013,
+      "count": 1145
+    },
+    {
+      "Model Year": 2014,
+      "count": 914
+    },
+    {
+      "Model Year": 2015,
+      "count": 1266
+    },
+    {
+      "Model Year": 2016,
+      "count": 1468
+    },
+    {
+      "Model Year": 2017,
+      "count": 2275
+    },
+    {
+      "Model Year": 2018,
+      "count": 4092
+    },
+    {
+      "Model Year": 2019,
+      "count": 3029
+    },
+    {
+      "Model Year": 2020,
+      "count": 3290
+    },
+    {
+      "Model Year": 2021,
+      "count": 5227
+    },
+    {
+      "Model Year": 2022,
+      "count": 7813
+    },
+    {
+      "Model Year": 2023,
+      "count": 16791
+    },
+    {
+      "Model Year": 2024,
+      "count": 2086
+    }
+  ],
+  "top_makes": [
+    {
+      "Make": "TESLA",
+      "count": 23127
+    },
+    {
+      "Make": "NISSAN",
+      "count": 3909
+    },
+    {
+      "Make": "CHEVROLET",
+      "count": 3543
+    },
+    {
+      "Make": "BMW",
+      "count": 2214
+    },
+    {
+      "Make": "FORD",
+      "count": 2028
+    },
+    {
+      "Make": "KIA",
+      "count": 1980
+    },
+    {
+      "Make": "TOYOTA",
+      "count": 1568
+    },
+    {
+      "Make": "JEEP",
+      "count": 1399
+    },
+    {
+      "Make": "VOLKSWAGEN",
+      "count": 1328
+    },
+    {
+      "Make": "HYUNDAI",
+      "count": 1234
+    }
+  ],
+  "type_dist": [
+    {
+      "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+      "count": 39461
+    },
+    {
+      "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+      "count": 10539
+    }
+  ],
+  "avg_range": {
+    "overall_avg_range": 59.19424,
+    "overall_median_range": 0.0
+  },
+  "range_by_make": [
+    {
+      "Make": "JAGUAR",
+      "avg_range": 197.68965517241378
+    },
+    {
+      "Make": "TH!NK",
+      "avg_range": 100.0
+    },
+    {
+      "Make": "CHEVROLET",
+      "avg_range": 89.5949760090319
+    },
+    {
+      "Make": "FIAT",
+      "avg_range": 85.62337662337663
+    },
+    {
+      "Make": "NISSAN",
+      "avg_range": 82.80890253261704
+    },
+    {
+      "Make": "TESLA",
+      "avg_range": 77.05551952263588
+    },
+    {
+      "Make": "SMART",
+      "avg_range": 62.411764705882355
+    },
+    {
+      "Make": "AZURE DYNAMICS",
+      "avg_range": 56.0
+    },
+    {
+      "Make": "AUDI",
+      "avg_range": 51.630097087378644
+    },
+    {
+      "Make": "KIA",
+      "avg_range": 47.13838383838384
+    }
+  ],
+  "by_county": [
+    {
+      "County": "King",
+      "count": 37502
+    },
+    {
+      "County": "Clark",
+      "count": 4838
+    },
+    {
+      "County": "Snohomish",
+      "count": 2553
+    },
+    {
+      "County": "Kitsap",
+      "count": 2154
+    },
+    {
+      "County": "Thurston",
+      "count": 1524
+    },
+    {
+      "County": "Cowlitz",
+      "count": 440
+    },
+    {
+      "County": "Jefferson",
+      "count": 393
+    },
+    {
+      "County": "Yakima",
+      "count": 306
+    },
+    {
+      "County": "Island",
+      "count": 152
+    },
+    {
+      "County": "Clallam",
+      "count": 53
+    }
+  ],
+  "by_city": [
+    {
+      "City": "Seattle",
+      "count": 10427
+    },
+    {
+      "City": "Bellevue",
+      "count": 4573
+    },
+    {
+      "City": "Vancouver",
+      "count": 3008
+    },
+    {
+      "City": "Kirkland",
+      "count": 2751
+    },
+    {
+      "City": "Sammamish",
+      "count": 2599
+    },
+    {
+      "City": "Tukwila",
+      "count": 2205
+    },
+    {
+      "City": "Redmond",
+      "count": 2104
+    },
+    {
+      "City": "Bothell",
+      "count": 1744
+    },
+    {
+      "City": "Renton",
+      "count": 1437
+    },
+    {
+      "City": "Shoreline",
+      "count": 1391
+    }
+  ],
+  "sample": {
+    "columns": [
+      "Model Year",
+      "Make",
+      "Model",
+      "Electric Vehicle Type",
+      "Electric Range",
+      "County",
+      "City",
+      "Base MSRP"
+    ],
+    "rows": [
+      {
+        "Model Year": 2020,
+        "Make": "TESLA",
+        "Model": "MODEL Y",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 291,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2023,
+        "Make": "TESLA",
+        "Model": "MODEL Y",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 0,
+        "County": "Snohomish",
+        "City": "Bothell",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2019,
+        "Make": "TESLA",
+        "Model": "MODEL S",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 270,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2016,
+        "Make": "TESLA",
+        "Model": "MODEL S",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 210,
+        "County": "King",
+        "City": "Issaquah",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2021,
+        "Make": "TESLA",
+        "Model": "MODEL Y",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 0,
+        "County": "Kitsap",
+        "City": "Suquamish",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2017,
+        "Make": "FORD",
+        "Model": "FUSION",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 21,
+        "County": "Thurston",
+        "City": "Yelm",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2013,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 75,
+        "County": "Yakima",
+        "City": "Yakima",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2018,
+        "Make": "KIA",
+        "Model": "OPTIMA",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 29,
+        "County": "Snohomish",
+        "City": "Bothell",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2015,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 84,
+        "County": "Kitsap",
+        "City": "Port Orchard",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2022,
+        "Make": "BMW",
+        "Model": "X5",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 30,
+        "County": "King",
+        "City": "Auburn",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2020,
+        "Make": "TESLA",
+        "Model": "MODEL Y",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 291,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2019,
+        "Make": "BMW",
+        "Model": "I3",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 126,
+        "County": "Kitsap",
+        "City": "Bainbridge Island",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2021,
+        "Make": "CHEVROLET",
+        "Model": "BOLT EV",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 0,
+        "County": "Yakima",
+        "City": "Yakima",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2021,
+        "Make": "AUDI",
+        "Model": "Q5 E",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 18,
+        "County": "Snohomish",
+        "City": "Lynnwood",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2015,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 84,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2013,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 75,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2013,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 75,
+        "County": "Snohomish",
+        "City": "Lynnwood",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2017,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 107,
+        "County": "Snohomish",
+        "City": "Bothell",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2020,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 322,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2019,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 220,
+        "County": "Yakima",
+        "City": "Yakima",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2017,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 107,
+        "County": "Thurston",
+        "City": "Olympia",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2014,
+        "Make": "BMW",
+        "Model": "I3",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 72,
+        "County": "King",
+        "City": "Renton",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2013,
+        "Make": "FORD",
+        "Model": "C-MAX",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 19,
+        "County": "Yakima",
+        "City": "Yakima",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2018,
+        "Make": "KIA",
+        "Model": "NIRO",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 26,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2012,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 73,
+        "County": "Thurston",
+        "City": "Tenino",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2016,
+        "Make": "FORD",
+        "Model": "C-MAX",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 19,
+        "County": "Thurston",
+        "City": "Olympia",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2018,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 151,
+        "County": "Thurston",
+        "City": "Olympia",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2021,
+        "Make": "AUDI",
+        "Model": "E-TRON",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 222,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2020,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 322,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2018,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 151,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2017,
+        "Make": "KIA",
+        "Model": "SOUL EV",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 93,
+        "County": "Thurston",
+        "City": "Olympia",
+        "Base MSRP": 32250
+      },
+      {
+        "Model Year": 2017,
+        "Make": "BMW",
+        "Model": "I8",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 14,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2023,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 0,
+        "County": "Thurston",
+        "City": "Lacey",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2024,
+        "Make": "KIA",
+        "Model": "EV9",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 0,
+        "County": "Snohomish",
+        "City": "Brier",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2018,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 151,
+        "County": "Thurston",
+        "City": "Olympia",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2017,
+        "Make": "BMW",
+        "Model": "X5",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 14,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2019,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 150,
+        "County": "Thurston",
+        "City": "Olympia",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2022,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 0,
+        "County": "Thurston",
+        "City": "Olympia",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2017,
+        "Make": "SMART",
+        "Model": "FORTWO",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 58,
+        "County": "Thurston",
+        "City": "Olympia",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2013,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 75,
+        "County": "King",
+        "City": "Shoreline",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2020,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 266,
+        "County": "Thurston",
+        "City": "Rochester",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2015,
+        "Make": "BMW",
+        "Model": "I3",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 72,
+        "County": "King",
+        "City": "Seattle",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2018,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 215,
+        "County": "Snohomish",
+        "City": "Bothell",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2019,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 220,
+        "County": "Thurston",
+        "City": "Tenino",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2023,
+        "Make": "KIA",
+        "Model": "SORENTO",
+        "Electric Vehicle Type": "Plug-in Hybrid Electric Vehicle (PHEV)",
+        "Electric Range": 32,
+        "County": "Yakima",
+        "City": "Yakima",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2018,
+        "Make": "TESLA",
+        "Model": "MODEL 3",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 215,
+        "County": "Snohomish",
+        "City": "Bothell",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2020,
+        "Make": "KIA",
+        "Model": "NIRO",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 239,
+        "County": "Thurston",
+        "City": "Lacey",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2015,
+        "Make": "VOLKSWAGEN",
+        "Model": "E-GOLF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 83,
+        "County": "Island",
+        "City": "Coupeville",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2013,
+        "Make": "NISSAN",
+        "Model": "LEAF",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 75,
+        "County": "King",
+        "City": "Renton",
+        "Base MSRP": 0
+      },
+      {
+        "Model Year": 2019,
+        "Make": "KIA",
+        "Model": "NIRO",
+        "Electric Vehicle Type": "Battery Electric Vehicle (BEV)",
+        "Electric Range": 239,
+        "County": "King",
+        "City": "Renton",
+        "Base MSRP": 0
+      }
+    ]
+  }
+}
